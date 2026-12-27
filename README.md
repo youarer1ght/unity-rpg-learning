@@ -1,24 +1,34 @@
 # Unity RPG Learning
 
-Unity 6（`6000.7.1f1`）RPG 游戏开发学习记录与项目仓库。
+基于 Unity 6（`6000.7.1f1`）从零开发的 2D RPG 游戏学习项目与进度记录。
+
+本项目跟随 Alex Dev 的 Udemy 课程 **《The Ultimate Guide to Creating an RPG Game in Unity 6》** 逐步实现，用于记录学习过程、练习 C# 与 Unity 游戏开发架构。
+
+## 课程参考
+
+- **原课程**：[The Ultimate Guide to Creating an RPG Game in Unity 6 (Udemy)](https://www.udemy.com/course/2d-rpg-alexdev/)
+- **旧版教程参考**：[Bilibili (BV1cM4y1p7RF)](https://www.bilibili.com/video/BV1cM4y1p7RF/)
 
 ## 开发环境
 
-- **Engine**: Unity `6000.7.1f1` (URP)
-- **IDE**: Visual Studio Code (`Unity` / `C# Dev Kit`)
+- **Engine**：Unity `6000.7.1f1`（URP 2D）
+- **IDE**：Visual Studio Code（`Unity` + `C# Dev Kit`）
+- **SDK**：.NET 10 LTS
 
-## 学习进度
+## 课程路线与学习进度
 
 - [x] 环境搭建（Unity 6 + VS Code + Git 版本控制）
-- [x] 角色基础移动与输入系统（移动、跳跃、地面检测、转向）
-- [ ] 动画与状态机（进行中：基础动画与攻击动画事件）
-- [ ] 战斗与技能系统
-- [ ] 敌人 AI 与关卡设计
-- [ ] UI、背包与存档系统
+- [x] 角色基础控制（移动、跳跃、地面检测、转向、基础动画与攻击事件）
+- [ ] 有限状态机（FSM）与多功能玩家控制器
+- [ ] 关卡搭建、视差背景（Parallax）与相机控制
+- [ ] 敌人 AI 与战斗系统（冲刺、反击、技能）
+- [ ] 进阶 RPG 系统（物品、制作、暴击 / 闪避 / 魔法伤害 / 元素效果等属性）
+- [ ] UI 界面与存档系统（进度、检查点、物品、技能、经验与货币）
+- [ ] 视觉特效、粒子打磨与游戏打包发布
 
 ## 日常提交约定
 
-每完成一个小节或功能点提交一次，例如：
+每完成一个小节或功能点提交一次：
 
 ```bash
 git add .
