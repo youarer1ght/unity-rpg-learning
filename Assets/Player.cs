@@ -112,6 +112,6 @@ public class Player : MonoBehaviour
 
     private void OnDrawGizmos()
     {
-        Gizmos.DrawLine(transformHandle.position, transform.position + new Vector3(0, -groundCheckDistance ));
+        Gizmos.DrawLine(transform.position, transform.position + new Vector3(0, -groundCheckDistance ));
     }
 }
