@@ -7,6 +7,7 @@
 ## 课程参考
 
 - **原课程**：[The Ultimate Guide to Creating an RPG Game in Unity 6 (Udemy)](https://www.udemy.com/course/2d-rpg-alexdev/)
+- **新版教程（B 站）**：[从0编程制作类银河恶魔城游戏 in Unity6 (BV1Zs3gzKEDP)](https://www.bilibili.com/video/BV1Zs3gzKEDP/)
 - **旧版教程参考**：[Bilibili (BV1cM4y1p7RF)](https://www.bilibili.com/video/BV1cM4y1p7RF/)
 
 ## 开发环境
