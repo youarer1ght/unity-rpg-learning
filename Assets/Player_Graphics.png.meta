@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: c50494050468c1348bd30bcefb0d5b00
+guid: f3ab0c500d3474a458bd0be8c27847de
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -382,7 +382,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -396,7 +396,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -422,7 +422,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -447,2179 +447,2553 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Player_Graphics_0
+      name: Warrior_Sheet-Effect_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 17
         y: 704
-        width: 69
-        height: 44
+        width: 20
+        height: 35
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 5a3527e375ffff34782971d03f7a0162
-      internalID: 1098149910
+      spriteID: 28af876736d63f1d0800000000000000
+      internalID: -3318188226485093758
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_1
+      name: Warrior_Sheet-Effect_1
       rect:
         serializedVersion: 2
-        x: 69
+        x: 86
         y: 704
-        width: 69
-        height: 44
+        width: 20
+        height: 35
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 9971cb491ef39ff4e938a618fa6b9ce4
-      internalID: 807525869
+      spriteID: a9672340d649915e0800000000000000
+      internalID: -1938354968663525734
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_2
+      name: Warrior_Sheet-Effect_2
       rect:
         serializedVersion: 2
-        x: 138
+        x: 154
         y: 704
-        width: 69
-        height: 44
+        width: 22
+        height: 34
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: d2933ea5958c2df4e8808044fe1b8af9
-      internalID: -36518743
+      spriteID: d0b93aa9b13fdb1c0800000000000000
+      internalID: -4486162353907066099
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_3
+      name: Warrior_Sheet-Effect_3
       rect:
         serializedVersion: 2
-        x: 207
+        x: 223
         y: 704
-        width: 69
-        height: 44
+        width: 22
+        height: 33
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: f3c2347e4e65a45499b9b8ad12963692
-      internalID: -471576597
+      spriteID: 3d9e7649d81936d90800000000000000
+      internalID: -7105675749794256429
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_4
+      name: Warrior_Sheet-Effect_4
       rect:
         serializedVersion: 2
-        x: 276
+        x: 293
         y: 704
-        width: 69
-        height: 44
+        width: 20
+        height: 33
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c62958f8b4685ad48800abb9a2b2136b
-      internalID: -838761139
+      spriteID: 5b3d315ca9d21fc00800000000000000
+      internalID: 932576740597027765
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_5
+      name: Warrior_Sheet-Effect_5
       rect:
         serializedVersion: 2
-        x: 345
+        x: 362
         y: 704
-        width: 69
-        height: 44
+        width: 20
+        height: 34
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8976b90dbfa35794dafbd3efd7bbbf54
-      internalID: -271002177
+      spriteID: 66c0993b9f255cf60800000000000000
+      internalID: 8053934741035486310
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_6
+      name: Warrior_Sheet-Effect_6
       rect:
         serializedVersion: 2
-        x: 0
+        x: 11
         y: 660
-        width: 69
-        height: 44
+        width: 27
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 3b0b2eef06e5040419efc8ad2071dd82
-      internalID: 824105424
+      spriteID: 81a1e28d80d19db30800000000000000
+      internalID: 4312510042007804440
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_7
+      name: Warrior_Sheet-Effect_7
       rect:
         serializedVersion: 2
-        x: 69
+        x: 81
+        y: 663
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7229272f7c3d38dc0800000000000000
+      internalID: -3637831218265681369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_8
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 662
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428aaa15dfb1f7d60800000000000000
+      internalID: 7890055846987212836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_9
+      rect:
+        serializedVersion: 2
+        x: 217
         y: 660
-        width: 69
-        height: 44
+        width: 28
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 3a28ce84ecc0c8c48905e7ac58cae570
-      internalID: 1141555340
+      spriteID: 2c5a6bdca8802a7e0800000000000000
+      internalID: -1755831512471263806
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_8
+      name: Warrior_Sheet-Effect_10
       rect:
         serializedVersion: 2
-        x: 138
+        x: 287
         y: 660
-        width: 69
-        height: 44
+        width: 31
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: f20a08c0be8762a49b9aadd0949dc409
-      internalID: 631663700
+      spriteID: fd7edc5ca617bac90800000000000000
+      internalID: -7157502479376193569
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_9
+      name: Warrior_Sheet-Effect_11
       rect:
         serializedVersion: 2
-        x: 207
-        y: 660
-        width: 69
-        height: 44
+        x: 357
+        y: 663
+        width: 30
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1c187d78fc20b8a4992b27bce9c5f604
-      internalID: 1609540921
+      spriteID: d95cf1ed4516f3aa0800000000000000
+      internalID: -6179113146597259875
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_10
+      name: Warrior_Sheet-Effect_12
       rect:
         serializedVersion: 2
-        x: 276
-        y: 660
-        width: 69
-        height: 44
+        x: 10
+        y: 618
+        width: 31
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 557aed83f71cece4a91deb510558f4e4
-      internalID: -1533225076
+      spriteID: 1bcf9e4afca652c90800000000000000
+      internalID: -7195227389596926799
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_11
+      name: Warrior_Sheet-Effect_13
       rect:
         serializedVersion: 2
-        x: 345
-        y: 660
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 2c93c7ad6fa4aef46b28c5d3fea013bb
-      internalID: 816335341
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_12
-      rect:
-        serializedVersion: 2
-        x: 0
+        x: 83
         y: 616
-        width: 69
-        height: 44
+        width: 24
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 03c6c6eeb580cab4a880c1c3e224be3b
-      internalID: -1736676529
+      spriteID: 1dc07d1b2db11bd90800000000000000
+      internalID: -7083850147136336687
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_13
+      name: Warrior_Sheet-Effect_14
       rect:
         serializedVersion: 2
-        x: 69
+        x: 149
         y: 616
-        width: 69
+        width: 29
         height: 44
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 64326de3fb723474fbfe761142115c9c
-      internalID: -113764482
+      spriteID: 2cd1023a08e36a290800000000000000
+      internalID: -7879541775824577086
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_14
+      name: Warrior_Sheet-Effect_15
       rect:
         serializedVersion: 2
-        x: 138
+        x: 215
+        y: 607
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9d2597326b696a0800000000000000
+      internalID: -6442761953431332421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_16
+      rect:
+        serializedVersion: 2
+        x: 286
         y: 616
-        width: 69
-        height: 44
+        width: 30
+        height: 34
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: a0ee515ea60b4f14d89753233587b934
-      internalID: 1629716562
+      spriteID: d7f424508e75d6390800000000000000
+      internalID: -7823500323640422531
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_15
+      name: Warrior_Sheet-Effect_17
       rect:
         serializedVersion: 2
-        x: 207
+        x: 357
         y: 616
-        width: 69
-        height: 44
+        width: 31
+        height: 34
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 862570625310eb948b4a252f6e9de471
-      internalID: 94455947
+      spriteID: 7e6b084927a7b6d20800000000000000
+      internalID: 3272844186751121127
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_16
+      name: Warrior_Sheet-Effect_18
       rect:
         serializedVersion: 2
-        x: 276
-        y: 616
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 3e5a3b6a0c7bd8647b348744730f2f96
-      internalID: 2079584523
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_17
-      rect:
-        serializedVersion: 2
-        x: 345
-        y: 616
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6d480fa6409b1eb4086425c08317153a
-      internalID: -1010818734
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_18
-      rect:
-        serializedVersion: 2
-        x: 0
+        x: 14
         y: 572
-        width: 69
-        height: 44
+        width: 29
+        height: 34
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 57187227cc787294fbff1333449d7a36
-      internalID: 778657578
+      spriteID: a3502cb876160c770800000000000000
+      internalID: 8629003983396144442
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_19
+      name: Warrior_Sheet-Effect_19
       rect:
         serializedVersion: 2
-        x: 69
+        x: 81
         y: 572
-        width: 69
-        height: 44
+        width: 50
+        height: 42
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ef1e376e3d18e214c97404aa04c3d8aa
-      internalID: -559783415
+      spriteID: 8f537281f6acbc9a0800000000000000
+      internalID: -6211648682532063752
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_20
+      name: Warrior_Sheet-Effect_20
       rect:
         serializedVersion: 2
-        x: 138
+        x: 151
         y: 572
-        width: 69
-        height: 44
+        width: 52
+        height: 41
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7dd176fe0501fa740a3f3d57a0061d12
-      internalID: 1759869913
+      spriteID: bc3766cb7748ea240800000000000000
+      internalID: 4804923502247703499
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_21
+      name: Warrior_Sheet-Effect_21
       rect:
         serializedVersion: 2
-        x: 207
+        x: 223
         y: 572
-        width: 69
-        height: 44
+        width: 42
+        height: 28
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: efa1ee1cc8c1393448608cd99e78a41a
-      internalID: -587968953
+      spriteID: d3dd1845f242839a0800000000000000
+      internalID: -6253208296904073923
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_22
+      name: Warrior_Sheet-Effect_22
       rect:
         serializedVersion: 2
-        x: 276
-        y: 572
-        width: 69
-        height: 44
+        x: 256
+        y: 596
+        width: 7
+        height: 11
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7fb3afb49a782cb4c9c0abe95a3e5024
-      internalID: -1455399221
+      spriteID: e0a648cc7a0c4baf0800000000000000
+      internalID: -381468241496348146
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_23
+      name: Warrior_Sheet-Effect_23
       rect:
         serializedVersion: 2
-        x: 345
+        x: 295
         y: 572
-        width: 69
-        height: 44
+        width: 25
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 906044d9de9d6944db87527de8041ca2
-      internalID: -521197105
+      spriteID: 0f206b18a5127f1e0800000000000000
+      internalID: -2164224423321271568
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_24
+      name: Warrior_Sheet-Effect_24
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 569
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0af8262980376660800000000000000
+      internalID: 7378919880078719499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_25
       rect:
         serializedVersion: 2
         x: 0
         y: 528
-        width: 69
+        width: 44
         height: 44
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 775ae1801ff29eb4ca82a34f92782fac
-      internalID: 533834543
+      spriteID: ba56cd503dbec4ff0800000000000000
+      internalID: -50406204238961237
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_25
+      name: Warrior_Sheet-Effect_26
       rect:
         serializedVersion: 2
-        x: 69
+        x: 70
         y: 528
-        width: 69
-        height: 44
+        width: 41
+        height: 42
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 21071d21a3a762c4f84b570a20a2c53f
-      internalID: -2128669423
+      spriteID: 4034e57e4a1e05720800000000000000
+      internalID: 2833012263988642564
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_26
+      name: Warrior_Sheet-Effect_27
       rect:
         serializedVersion: 2
-        x: 138
+        x: 151
         y: 528
-        width: 69
-        height: 44
+        width: 25
+        height: 35
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 72ad555208642574cbdc38a3958b3253
-      internalID: 1355076478
+      spriteID: 76f40d9af97487610800000000000000
+      internalID: 1619122817114066791
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_27
+      name: Warrior_Sheet-Effect_28
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 530
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53ec4bd95e234cc0800000000000000
+      internalID: -3728085103066422436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_29
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 563
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f907b0ec978ea940800000000000000
+      internalID: 5309330118571133426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_30
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 556
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8059943f813dad10800000000000000
+      internalID: 2138419889203400846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_31
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 557
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d64a44a088b5bc0800000000000000
+      internalID: -3793288683446833867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_32
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 550
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d16141b268426c60800000000000000
+      internalID: 7809884292531708377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_33
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 547
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9c1b92cf54d8970800000000000000
+      internalID: 8758733799639075308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_34
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 537
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54eab98a8b60e4b30800000000000000
+      internalID: 4273360486593703493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_35
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 543
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bed2425d10b4970800000000000000
+      internalID: 8740081516789230483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_36
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 529
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89a2a0c56689ea30800000000000000
+      internalID: 4245071895355107723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_37
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 532
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c07c820a8627e170800000000000000
+      internalID: 8207571220096118977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_38
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 484
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc49522796f97cd60800000000000000
+      internalID: 7910466545735013580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_39
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 503
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781c339b55b4d73c0800000000000000
+      internalID: -4360246032673291897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_40
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 513
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fce387fd4d1beaa0800000000000000
+      internalID: -6130774247032492815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_41
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 506
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc7b1ab88ea8f390800000000000000
+      internalID: -7784280053648753441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_42
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 501
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2b0a2eb85748f80800000000000000
+      internalID: -8105224185696963899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_43
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 491
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df897b2b4fba7d700800000000000000
+      internalID: 565109345717033213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_44
       rect:
         serializedVersion: 2
         x: 207
-        y: 528
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 02cac3acc2c83fa4cbd126ec3212717e
-      internalID: 112670211
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_28
-      rect:
-        serializedVersion: 2
-        x: 276
-        y: 528
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d87fb83bd5c559d458f2e202cddb89b9
-      internalID: -1143688911
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_29
-      rect:
-        serializedVersion: 2
-        x: 345
-        y: 528
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 7e8021c77a3da7b429e03eebbb27c3de
-      internalID: 917448157
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_30
-      rect:
-        serializedVersion: 2
-        x: 0
         y: 484
-        width: 69
-        height: 44
+        width: 42
+        height: 33
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c04b78eae99240249bf2189945108701
-      internalID: 532963475
+      spriteID: ca890c403cb9aa130800000000000000
+      internalID: 3578844115799939244
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_31
+      name: Warrior_Sheet-Effect_45
       rect:
         serializedVersion: 2
-        x: 69
+        x: 72
         y: 484
-        width: 69
-        height: 44
+        width: 35
+        height: 28
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 9b87da1889feec14f80a58344ca89548
-      internalID: -237323878
+      spriteID: 8b985510d08992c80800000000000000
+      internalID: -8346973252730123848
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_32
+      name: Warrior_Sheet-Effect_46
       rect:
         serializedVersion: 2
-        x: 138
+        x: 139
         y: 484
-        width: 69
-        height: 44
+        width: 39
+        height: 19
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c0f2b3be12e8c084c9172d32d6d145e1
-      internalID: 331858476
+      spriteID: 7d1e2c46836b20330800000000000000
+      internalID: 3675700599212663255
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_33
+      name: Warrior_Sheet-Effect_47
       rect:
         serializedVersion: 2
-        x: 207
-        y: 484
-        width: 69
-        height: 44
+        x: 162
+        y: 503
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 4a7c33788d5e50441aaa752aef1badfe
-      internalID: -682534425
+      spriteID: 746fd5814a085f9a0800000000000000
+      internalID: -6199907869733816761
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_34
+      name: Warrior_Sheet-Effect_48
       rect:
         serializedVersion: 2
         x: 276
         y: 484
-        width: 69
-        height: 44
+        width: 44
+        height: 24
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 05bc0e03164432b46a05eaa5e8dd146d
-      internalID: 805894097
+      spriteID: abcd9374842152280800000000000000
+      internalID: -9068822172998705990
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_35
+      name: Warrior_Sheet-Effect_49
       rect:
         serializedVersion: 2
         x: 345
         y: 484
-        width: 69
-        height: 44
+        width: 42
+        height: 21
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: dc3c1ca110242e64fabcd8ee109965d9
-      internalID: 1662221498
+      spriteID: 6bf5543a18d815240800000000000000
+      internalID: 4778756267546337206
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_36
+      name: Warrior_Sheet-Effect_50
       rect:
         serializedVersion: 2
         x: 0
         y: 440
-        width: 69
-        height: 44
+        width: 42
+        height: 20
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: f8682ea49010bdc4f892e6f3e9d20829
-      internalID: -1199068553
+      spriteID: 8f872d5bac302d4b0800000000000000
+      internalID: -5417263232604538632
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_37
+      name: Warrior_Sheet-Effect_51
       rect:
         serializedVersion: 2
-        x: 69
+        x: 89
         y: 440
-        width: 69
-        height: 44
+        width: 21
+        height: 34
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: a86da09cc180bb94f93d7a92f77db7b1
-      internalID: -1782436678
+      spriteID: bc6e86ace69dc7e80800000000000000
+      internalID: -8179423753346160949
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_38
+      name: Warrior_Sheet-Effect_52
       rect:
         serializedVersion: 2
-        x: 138
+        x: 154
         y: 440
-        width: 69
-        height: 44
+        width: 23
+        height: 33
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 2f7489b4cfbb90d4982920a151b8f6ef
-      internalID: -963887138
+      spriteID: c0a64c88b1be6b9e0800000000000000
+      internalID: -1605837713619785204
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_39
+      name: Warrior_Sheet-Effect_53
       rect:
         serializedVersion: 2
-        x: 207
+        x: 224
         y: 440
-        width: 69
-        height: 44
+        width: 22
+        height: 33
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 77a7742783e247f44a9eaad5e961f8c0
-      internalID: 855226761
+      spriteID: 935bf077f9031fa70800000000000000
+      internalID: 8858915403469927737
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_40
+      name: Warrior_Sheet-Effect_54
       rect:
         serializedVersion: 2
-        x: 276
+        x: 294
         y: 440
-        width: 69
-        height: 44
+        width: 23
+        height: 34
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 00894ee527b3ac040b75f4e57e5cd6e2
-      internalID: 749992149
+      spriteID: 798169dd708d90a40800000000000000
+      internalID: 5335032761891035287
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_41
+      name: Warrior_Sheet-Effect_55
       rect:
         serializedVersion: 2
-        x: 345
-        y: 440
-        width: 69
-        height: 44
+        x: 363
+        y: 442
+        width: 22
+        height: 35
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 179f90ba8acc8e440b6cfbd52b13c3bb
-      internalID: -1063039201
+      spriteID: d4a8a850ab543d670800000000000000
+      internalID: 8562263981820643917
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_42
+      name: Warrior_Sheet-Effect_56
       rect:
         serializedVersion: 2
-        x: 0
+        x: 18
+        y: 398
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5085d29494f66b60800000000000000
+      internalID: 7739141928638578783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_57
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 398
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71208d73461e77e0800000000000000
+      internalID: -1765949524758486658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_58
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 399
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58cb2f062b6a7ce0800000000000000
+      internalID: -1406694122392401829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_59
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 399
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c86b6a224e15630800000000000000
+      internalID: 3914160388638673933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_60
+      rect:
+        serializedVersion: 2
+        x: 293
         y: 396
-        width: 69
-        height: 44
+        width: 23
+        height: 36
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 4f23859bb68f53248a4e0e08ae6e8b05
-      internalID: -1178295931
+      spriteID: 8e224b55cd31ad900800000000000000
+      internalID: 709901728315876072
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_43
+      name: Warrior_Sheet-Effect_61
       rect:
         serializedVersion: 2
-        x: 69
+        x: 362
         y: 396
-        width: 69
-        height: 44
+        width: 23
+        height: 36
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 50314e31a79be094d83acd7cbf481c29
-      internalID: -157989071
+      spriteID: 8346cc3ce2c70a1b0800000000000000
+      internalID: -5647377392427310024
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_44
+      name: Warrior_Sheet-Effect_62
       rect:
         serializedVersion: 2
-        x: 138
-        y: 396
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 53a1a2cae3cd0004dac1a365141776d6
-      internalID: 330955095
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_45
-      rect:
-        serializedVersion: 2
-        x: 207
-        y: 396
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 1da89a84c9a74d847aaf8a82a0051943
-      internalID: -2008019544
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_46
-      rect:
-        serializedVersion: 2
-        x: 276
-        y: 396
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 90091909e109ed9439a47cf5d6dbae99
-      internalID: 972891297
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_47
-      rect:
-        serializedVersion: 2
-        x: 345
-        y: 396
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 50c7cf31ce0d8ae4296a045d78e31fef
-      internalID: 1258156440
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_48
-      rect:
-        serializedVersion: 2
-        x: 0
+        x: 17
         y: 352
-        width: 69
-        height: 44
+        width: 23
+        height: 36
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7cb05a06191350b4b907cbb72e204393
-      internalID: -1320928985
+      spriteID: 48b04ab55e2a219b0800000000000000
+      internalID: -5110843521143403644
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_49
+      name: Warrior_Sheet-Effect_63
       rect:
         serializedVersion: 2
-        x: 69
-        y: 352
-        width: 69
-        height: 44
+        x: 82
+        y: 360
+        width: 21
+        height: 35
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 5a2ae458338c7f64e943d2b8848a3370
-      internalID: -506026260
+      spriteID: b148136d414974880800000000000000
+      internalID: -8626763743991069669
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_50
+      name: Warrior_Sheet-Effect_64
       rect:
         serializedVersion: 2
-        x: 138
-        y: 352
-        width: 69
-        height: 44
+        x: 154
+        y: 353
+        width: 18
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: d727be52f30371a42b3e8a1fd5756090
-      internalID: 2077424689
+      spriteID: a5b9631516570b780800000000000000
+      internalID: -8669300221853394086
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_51
+      name: Warrior_Sheet-Effect_65
       rect:
         serializedVersion: 2
-        x: 207
-        y: 352
-        width: 69
-        height: 44
+        x: 224
+        y: 353
+        width: 17
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: dc64f175485a6264e94401f4dc29fa26
-      internalID: -1877263386
+      spriteID: 6f83b1682b4ee8880800000000000000
+      internalID: -8606690382453196554
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_52
+      name: Warrior_Sheet-Effect_66
       rect:
         serializedVersion: 2
-        x: 276
-        y: 352
-        width: 69
-        height: 44
+        x: 292
+        y: 353
+        width: 18
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 2af9080960136b445a6194d7a0741b7e
-      internalID: -2073193697
+      spriteID: 6c59f171cc5a112f0800000000000000
+      internalID: -1003838945947052602
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_53
+      name: Warrior_Sheet-Effect_67
       rect:
         serializedVersion: 2
-        x: 345
-        y: 352
-        width: 69
-        height: 44
+        x: 363
+        y: 353
+        width: 16
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 6c86f0e12d67643439805c53495db6dd
-      internalID: 1863775143
+      spriteID: 148bd2c1ae6f9c810800000000000000
+      internalID: 1786230212584650817
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_54
+      name: Warrior_Sheet-Effect_68
       rect:
         serializedVersion: 2
-        x: 0
-        y: 308
-        width: 69
-        height: 44
+        x: 18
+        y: 309
+        width: 16
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 52dcf87879cd9604592188f3b4db206b
-      internalID: 1254954020
+      spriteID: 267d86d93a0a13820800000000000000
+      internalID: 2896272659956946786
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_55
+      name: Warrior_Sheet-Effect_69
       rect:
         serializedVersion: 2
-        x: 69
-        y: 308
-        width: 69
-        height: 44
+        x: 87
+        y: 309
+        width: 16
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 55a388109b670d247bfda395f6fbc287
-      internalID: 2106591516
+      spriteID: a6c5bc4b423468d10800000000000000
+      internalID: 2127461698910248042
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_56
+      name: Warrior_Sheet-Effect_70
       rect:
         serializedVersion: 2
-        x: 138
-        y: 308
-        width: 69
-        height: 44
+        x: 154
+        y: 309
+        width: 18
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c8c3a6c9a0cff5446907c8fb303aebf3
-      internalID: 265445099
+      spriteID: 89ad6163d86c92b70800000000000000
+      internalID: 8874842850510428824
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_57
+      name: Warrior_Sheet-Effect_71
       rect:
         serializedVersion: 2
-        x: 207
-        y: 308
-        width: 69
-        height: 44
+        x: 223
+        y: 309
+        width: 18
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 6c2e5fd3eab31cf46afade53b1b9f4cc
-      internalID: -1236815915
+      spriteID: aaf81ae6efa51bfe0800000000000000
+      internalID: -1175057978942713942
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_58
+      name: Warrior_Sheet-Effect_72
       rect:
         serializedVersion: 2
-        x: 276
-        y: 308
-        width: 69
-        height: 44
+        x: 293
+        y: 309
+        width: 17
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 4809e10aba376d84e920e15c9147d3ec
-      internalID: -1859845200
+      spriteID: 693da9a5792e48470800000000000000
+      internalID: 8396084745013482390
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_59
+      name: Warrior_Sheet-Effect_73
       rect:
         serializedVersion: 2
-        x: 345
-        y: 308
-        width: 69
-        height: 44
+        x: 363
+        y: 309
+        width: 16
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: f111c77fb2d29684d9680471e8b6fe2c
-      internalID: 182251663
+      spriteID: ff1e5edd937b197b0800000000000000
+      internalID: -5219189033981844993
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_60
+      name: Warrior_Sheet-Effect_74
       rect:
         serializedVersion: 2
-        x: 0
+        x: 15
+        y: 265
+        width: 18
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742ea1bca44f0bf60800000000000000
+      internalID: 8048201136183370311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_75
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 265
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339d734b988af7ab0800000000000000
+      internalID: -5008098951225157325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_76
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 265
+        width: 18
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d7ab7f311e59030800000000000000
+      internalID: 3500951761227251082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_77
+      rect:
+        serializedVersion: 2
+        x: 223
         y: 264
-        width: 69
-        height: 44
+        width: 22
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 3071ad0b4044311439bb2960e45f5383
-      internalID: 1640883978
+      spriteID: 593bc6e4c31d934f0800000000000000
+      internalID: -848416997838638187
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_61
+      name: Warrior_Sheet-Effect_78
       rect:
         serializedVersion: 2
-        x: 69
+        x: 291
         y: 264
-        width: 69
-        height: 44
+        width: 23
+        height: 25
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ca7cf15214150634da8927232843ce49
-      internalID: -1734448410
+      spriteID: 9503c4ce172afd9e0800000000000000
+      internalID: -1594377132886445991
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_62
+      name: Warrior_Sheet-Effect_79
       rect:
         serializedVersion: 2
-        x: 138
+        x: 360
         y: 264
-        width: 69
-        height: 44
+        width: 23
+        height: 25
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 386eb723e562b0f438794ded91883c9c
-      internalID: 142079991
+      spriteID: 1568b6af19270d190800000000000000
+      internalID: -7939720171757009327
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_63
+      name: Warrior_Sheet-Effect_80
       rect:
         serializedVersion: 2
-        x: 207
-        y: 264
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a85a40fd8edd60d4cb7b767a318d3c04
-      internalID: -156989227
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_64
-      rect:
-        serializedVersion: 2
-        x: 276
-        y: 264
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: e58389d45d4724a4995d8dd4ed81ca0b
-      internalID: -1517698872
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_65
-      rect:
-        serializedVersion: 2
-        x: 345
-        y: 264
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 8733be4407380464f9f0ff6c15b4282e
-      internalID: -192869830
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_66
-      rect:
-        serializedVersion: 2
-        x: 0
+        x: 15
         y: 220
-        width: 69
-        height: 44
+        width: 23
+        height: 24
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 56b17a51f1e5a954cb32ec4be86f8dd1
-      internalID: -1491236132
+      spriteID: e27c419a384216b30800000000000000
+      internalID: 4278741268874708782
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_67
+      name: Warrior_Sheet-Effect_81
       rect:
         serializedVersion: 2
-        x: 69
+        x: 84
         y: 220
-        width: 69
-        height: 44
+        width: 23
+        height: 24
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1cd7b9c131f18254090a5a268fee3b94
-      internalID: 965475238
+      spriteID: 50b4d50d28ac6f2b0800000000000000
+      internalID: -5551026827497223419
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_68
+      name: Warrior_Sheet-Effect_82
       rect:
         serializedVersion: 2
-        x: 138
+        x: 154
         y: 220
-        width: 69
-        height: 44
+        width: 22
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7331bb753917d6e4ab8932073c7a21a2
-      internalID: -1244037479
+      spriteID: cbb887f04413d2ed0800000000000000
+      internalID: -2437237654950474820
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_69
+      name: Warrior_Sheet-Effect_83
       rect:
         serializedVersion: 2
-        x: 207
+        x: 219
         y: 220
-        width: 69
-        height: 44
+        width: 31
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: b4cd324f502af6b4f98b0cecc9f4d73c
-      internalID: -169968731
+      spriteID: d86d1e2f0b705cea0800000000000000
+      internalID: -5853263684127566195
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_70
+      name: Warrior_Sheet-Effect_84
       rect:
         serializedVersion: 2
-        x: 276
+        x: 289
         y: 220
-        width: 69
-        height: 44
+        width: 30
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: cc27af10781c01c47894fbd35fbeaa9d
-      internalID: -522466355
+      spriteID: 3d9bc0f5ef0e03b00800000000000000
+      internalID: 806391716420303315
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_71
+      name: Warrior_Sheet-Effect_85
       rect:
         serializedVersion: 2
-        x: 345
+        x: 358
         y: 220
-        width: 69
-        height: 44
+        width: 30
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8d57e7dd3ee16e248901fa7aa49dff88
-      internalID: -543644335
+      spriteID: 34b0cb28dd9a71590800000000000000
+      internalID: -7703501868747715773
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_72
+      name: Warrior_Sheet-Effect_86
       rect:
         serializedVersion: 2
-        x: 0
+        x: 13
         y: 176
-        width: 69
-        height: 44
+        width: 30
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 5633846d9159084478b7cc909d1602e0
-      internalID: 1805543434
+      spriteID: 7e306862485cc40b0800000000000000
+      internalID: -5742998253431553049
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_73
+      name: Warrior_Sheet-Effect_87
       rect:
         serializedVersion: 2
-        x: 69
+        x: 76
         y: 176
-        width: 69
-        height: 44
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 16c6c0f7e969ce441849e960b8438215
-      internalID: 1835919829
+      spriteID: d6cd346a0f1e38510800000000000000
+      internalID: 1550331120443448429
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_74
+      name: Warrior_Sheet-Effect_88
       rect:
         serializedVersion: 2
-        x: 138
+        x: 81
         y: 176
-        width: 69
-        height: 44
+        width: 25
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 651ac50ed5b649e49b8a71791ac54957
-      internalID: -197884121
+      spriteID: 77ef422fa4b5711d0800000000000000
+      internalID: -3380132617870049673
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_75
+      name: Warrior_Sheet-Effect_89
       rect:
         serializedVersion: 2
-        x: 207
+        x: 145
         y: 176
-        width: 69
-        height: 44
+        width: 30
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 0490fc4e6eed6624681d0008a8f63b77
-      internalID: -688029118
+      spriteID: 27e4569fda911a3a0800000000000000
+      internalID: -6656010539272679822
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_76
+      name: Warrior_Sheet-Effect_90
       rect:
         serializedVersion: 2
-        x: 276
+        x: 213
         y: 176
-        width: 69
-        height: 44
+        width: 32
+        height: 33
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: e7d2150669e14a14fbdb31d1c0c1b9ec
-      internalID: -977766193
+      spriteID: 8ccc45819b6f822a0800000000000000
+      internalID: -6761883565659206456
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_77
+      name: Warrior_Sheet-Effect_91
       rect:
         serializedVersion: 2
-        x: 345
+        x: 283
         y: 176
-        width: 69
-        height: 44
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 35c5b815658d7ad4a99ba9711d1d3993
-      internalID: 519933018
+      spriteID: da8647e23a2e2c2e0800000000000000
+      internalID: -2106872485169043283
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_78
+      name: Warrior_Sheet-Effect_92
       rect:
         serializedVersion: 2
-        x: 0
+        x: 288
+        y: 176
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f599fc00bc8401b0800000000000000
+      internalID: -5691269341329648135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_93
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 176
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042ae976164a82a80800000000000000
+      internalID: -8491356359149837760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_94
+      rect:
+        serializedVersion: 2
+        x: 6
         y: 132
-        width: 69
-        height: 44
+        width: 33
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: d4a5841f97d994640ab3b0278c4671c7
-      internalID: -56374152
+      spriteID: a9b1958327d24d1c0800000000000000
+      internalID: -4479905760731915366
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_79
+      name: Warrior_Sheet-Effect_95
       rect:
         serializedVersion: 2
-        x: 69
+        x: 79
         y: 132
-        width: 69
-        height: 44
+        width: 60
+        height: 39
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 629f752bf8a9c594da4faaab6897fabe
-      internalID: -972207802
+      spriteID: 6ac7f8412a8710490800000000000000
+      internalID: -7781806043594523482
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_80
+      name: Warrior_Sheet-Effect_96
       rect:
         serializedVersion: 2
-        x: 138
+        x: 152
         y: 132
-        width: 69
-        height: 44
+        width: 56
+        height: 38
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 2325b9685d746ed4c8dfbd4f7c3c0cf3
-      internalID: -1411122156
+      spriteID: be2e68227f0c56dd0800000000000000
+      internalID: -2493374651010981141
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_81
+      name: Warrior_Sheet-Effect_97
       rect:
         serializedVersion: 2
-        x: 207
+        x: 222
         y: 132
-        width: 69
-        height: 44
+        width: 45
+        height: 28
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: d80d1ffdaa371c14b994db0b2f7053f2
-      internalID: 1829362430
+      spriteID: fce9377960ec75590800000000000000
+      internalID: -7685447711378399537
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_82
+      name: Warrior_Sheet-Effect_98
       rect:
         serializedVersion: 2
-        x: 276
+        x: 291
         y: 132
-        width: 69
-        height: 44
+        width: 45
+        height: 28
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 63555772d003cc84ebc2b3cb2e59328d
-      internalID: 1524360567
+      spriteID: 167ca87256ecdea00800000000000000
+      internalID: 787512443710130017
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_83
+      name: Warrior_Sheet-Effect_99
       rect:
         serializedVersion: 2
-        x: 345
+        x: 360
         y: 132
-        width: 69
-        height: 44
+        width: 44
+        height: 28
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 2235c8cd0e50b0e4ba1542b9be3a4cb3
-      internalID: -267900018
+      spriteID: e80a87bfb47a32710800000000000000
+      internalID: 1667360231840587918
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_84
+      name: Warrior_Sheet-Effect_100
       rect:
         serializedVersion: 2
-        x: 0
+        x: 19
         y: 88
-        width: 69
-        height: 44
+        width: 18
+        height: 33
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 18182478ca3d3ba4a817bd4ed5fa7932
-      internalID: -1161276122
+      spriteID: 5e7e88b4549aa1f80800000000000000
+      internalID: -8135003661806278683
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_85
+      name: Warrior_Sheet-Effect_101
       rect:
         serializedVersion: 2
-        x: 69
+        x: 84
         y: 88
-        width: 69
-        height: 44
+        width: 22
+        height: 34
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ad738833acca2aa4f89d6c8ab953b4bd
-      internalID: 622663440
+      spriteID: 690fd9a548e3a9100800000000000000
+      internalID: 115473478628274326
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_86
+      name: Warrior_Sheet-Effect_102
       rect:
         serializedVersion: 2
-        x: 138
+        x: 150
         y: 88
-        width: 69
-        height: 44
+        width: 33
+        height: 20
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8c3795bba9641e04f9ddb127b7db492b
-      internalID: -1525370774
+      spriteID: bc60ec8d8208c99b0800000000000000
+      internalID: -5072038167401593141
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_87
+      name: Warrior_Sheet-Effect_103
       rect:
         serializedVersion: 2
-        x: 207
+        x: 215
         y: 88
-        width: 69
-        height: 44
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8ba2962f1b7bd7449b45e912f856ec7c
-      internalID: -1537258637
+      spriteID: c5f66d8d79148c010800000000000000
+      internalID: 1209288620382777180
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_88
+      name: Warrior_Sheet-Effect_104
       rect:
         serializedVersion: 2
-        x: 276
+        x: 220
         y: 88
-        width: 69
-        height: 44
+        width: 32
+        height: 20
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: db3116449541a8e42bfb2ff6bf0fd7b4
-      internalID: -476566607
+      spriteID: a477c7723c6f44750800000000000000
+      internalID: 6288422297757579082
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_89
+      name: Warrior_Sheet-Effect_105
       rect:
         serializedVersion: 2
-        x: 345
+        x: 284
         y: 88
-        width: 69
-        height: 44
+        width: 37
+        height: 20
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: f25986e2c5152304bb101b5c78b482c4
-      internalID: 277144687
+      spriteID: 65956f36180df9970800000000000000
+      internalID: 8763952654032722262
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_90
+      name: Warrior_Sheet-Effect_106
       rect:
         serializedVersion: 2
-        x: 0
+        x: 297
+        y: 48
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d616d82e4d710b60800000000000000
+      internalID: 7710581811681040085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_107
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 88
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8ce836245a695c0800000000000000
+      internalID: -4208995097174423316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Sheet-Effect_108
+      rect:
+        serializedVersion: 2
+        x: 13
         y: 44
-        width: 69
-        height: 44
+        width: 26
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 61b8a1b64236cd744a6fdd4e66bfb3db
-      internalID: -1385853640
+      spriteID: acad70441d528ef20800000000000000
+      internalID: 3452050695099243210
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_91
+      name: Warrior_Sheet-Effect_109
       rect:
         serializedVersion: 2
-        x: 69
-        y: 44
-        width: 69
-        height: 44
+        x: 91
+        y: 50
+        width: 20
+        height: 36
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 52354cb36fc018e499698a1a5b5fcd00
-      internalID: 287195583
+      spriteID: 73a9bd473478d8d10800000000000000
+      internalID: 2129506922609220151
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_92
+      name: Warrior_Sheet-Effect_110
       rect:
         serializedVersion: 2
-        x: 138
-        y: 44
-        width: 69
-        height: 44
+        x: 160
+        y: 47
+        width: 20
+        height: 36
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: cfc476b1bf230b44da4c95d519c19795
-      internalID: 637996351
+      spriteID: cee9295aebe49a380800000000000000
+      internalID: -8959543402948288788
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_93
+      name: Warrior_Sheet-Effect_111
       rect:
         serializedVersion: 2
-        x: 207
-        y: 44
-        width: 69
-        height: 44
+        x: 228
+        y: 46
+        width: 20
+        height: 39
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 94087603454e8654c87e87e28db2e3ef
-      internalID: -455133387
+      spriteID: 9d2bde57414664ac0800000000000000
+      internalID: -3871296790637727015
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_94
+      name: Warrior_Sheet-Effect_112
       rect:
         serializedVersion: 2
-        x: 276
-        y: 44
-        width: 69
-        height: 44
+        x: 365
+        y: 50
+        width: 20
+        height: 36
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ab125cba43e487f4d8e6b5d13f04a364
-      internalID: -196567724
+      spriteID: 5a4b5ccfe6b12c600800000000000000
+      internalID: 486981873210602661
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_95
+      name: Warrior_Sheet-Effect_113
       rect:
         serializedVersion: 2
-        x: 345
-        y: 44
-        width: 69
-        height: 44
+        x: 20
+        y: 3
+        width: 20
+        height: 36
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: bf5c3b4b7247999408ee97489f7ee9bf
-      internalID: 555109793
+      spriteID: 27599584f37abad40800000000000000
+      internalID: 5596750852176582002
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_96
+      name: Warrior_Sheet-Effect_114
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 69
-        height: 44
+        x: 89
+        y: 2
+        width: 20
+        height: 39
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 9d10b63c77af28e4bb740ff5b1dca1e5
-      internalID: 221572006
+      spriteID: dc4ba90313174fdf0800000000000000
+      internalID: -147368431713602355
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Graphics_97
+      name: Warrior_Sheet-Effect_115
       rect:
         serializedVersion: 2
-        x: 69
-        y: 0
-        width: 69
-        height: 44
+        x: 158
+        y: 4
+        width: 20
+        height: 40
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 2d9a5979640024144b1f637559765f30
-      internalID: 686506557
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Graphics_98
-      rect:
-        serializedVersion: 2
-        x: 138
-        y: 0
-        width: 69
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: bdcbd7a171f498c468e52dfd3855f748
-      internalID: 2107745045
+      spriteID: 811fb62ccc1c55a50800000000000000
+      internalID: 6509321921613263128
       vertices: []
       indices: 
       edges: []
@@ -2628,7 +3002,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 0d286ef996c575949b997763f03a3f55
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -2636,109 +3010,124 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":69.0,"y":44.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Player_Graphics_0: 1098149910
-      Player_Graphics_1: 807525869
-      Player_Graphics_10: -1533225076
-      Player_Graphics_11: 816335341
-      Player_Graphics_12: -1736676529
-      Player_Graphics_13: -113764482
-      Player_Graphics_14: 1629716562
-      Player_Graphics_15: 94455947
-      Player_Graphics_16: 2079584523
-      Player_Graphics_17: -1010818734
-      Player_Graphics_18: 778657578
-      Player_Graphics_19: -559783415
-      Player_Graphics_2: -36518743
-      Player_Graphics_20: 1759869913
-      Player_Graphics_21: -587968953
-      Player_Graphics_22: -1455399221
-      Player_Graphics_23: -521197105
-      Player_Graphics_24: 533834543
-      Player_Graphics_25: -2128669423
-      Player_Graphics_26: 1355076478
-      Player_Graphics_27: 112670211
-      Player_Graphics_28: -1143688911
-      Player_Graphics_29: 917448157
-      Player_Graphics_3: -471576597
-      Player_Graphics_30: 532963475
-      Player_Graphics_31: -237323878
-      Player_Graphics_32: 331858476
-      Player_Graphics_33: -682534425
-      Player_Graphics_34: 805894097
-      Player_Graphics_35: 1662221498
-      Player_Graphics_36: -1199068553
-      Player_Graphics_37: -1782436678
-      Player_Graphics_38: -963887138
-      Player_Graphics_39: 855226761
-      Player_Graphics_4: -838761139
-      Player_Graphics_40: 749992149
-      Player_Graphics_41: -1063039201
-      Player_Graphics_42: -1178295931
-      Player_Graphics_43: -157989071
-      Player_Graphics_44: 330955095
-      Player_Graphics_45: -2008019544
-      Player_Graphics_46: 972891297
-      Player_Graphics_47: 1258156440
-      Player_Graphics_48: -1320928985
-      Player_Graphics_49: -506026260
-      Player_Graphics_5: -271002177
-      Player_Graphics_50: 2077424689
-      Player_Graphics_51: -1877263386
-      Player_Graphics_52: -2073193697
-      Player_Graphics_53: 1863775143
-      Player_Graphics_54: 1254954020
-      Player_Graphics_55: 2106591516
-      Player_Graphics_56: 265445099
-      Player_Graphics_57: -1236815915
-      Player_Graphics_58: -1859845200
-      Player_Graphics_59: 182251663
-      Player_Graphics_6: 824105424
-      Player_Graphics_60: 1640883978
-      Player_Graphics_61: -1734448410
-      Player_Graphics_62: 142079991
-      Player_Graphics_63: -156989227
-      Player_Graphics_64: -1517698872
-      Player_Graphics_65: -192869830
-      Player_Graphics_66: -1491236132
-      Player_Graphics_67: 965475238
-      Player_Graphics_68: -1244037479
-      Player_Graphics_69: -169968731
-      Player_Graphics_7: 1141555340
-      Player_Graphics_70: -522466355
-      Player_Graphics_71: -543644335
-      Player_Graphics_72: 1805543434
-      Player_Graphics_73: 1835919829
-      Player_Graphics_74: -197884121
-      Player_Graphics_75: -688029118
-      Player_Graphics_76: -977766193
-      Player_Graphics_77: 519933018
-      Player_Graphics_78: -56374152
-      Player_Graphics_79: -972207802
-      Player_Graphics_8: 631663700
-      Player_Graphics_80: -1411122156
-      Player_Graphics_81: 1829362430
-      Player_Graphics_82: 1524360567
-      Player_Graphics_83: -267900018
-      Player_Graphics_84: -1161276122
-      Player_Graphics_85: 622663440
-      Player_Graphics_86: -1525370774
-      Player_Graphics_87: -1537258637
-      Player_Graphics_88: -476566607
-      Player_Graphics_89: 277144687
-      Player_Graphics_9: 1609540921
-      Player_Graphics_90: -1385853640
-      Player_Graphics_91: 287195583
-      Player_Graphics_92: 637996351
-      Player_Graphics_93: -455133387
-      Player_Graphics_94: -196567724
-      Player_Graphics_95: 555109793
-      Player_Graphics_96: 221572006
-      Player_Graphics_97: 686506557
-      Player_Graphics_98: 2107745045
+      Warrior_Sheet-Effect_0: -3318188226485093758
+      Warrior_Sheet-Effect_1: -1938354968663525734
+      Warrior_Sheet-Effect_10: -7157502479376193569
+      Warrior_Sheet-Effect_100: -8135003661806278683
+      Warrior_Sheet-Effect_101: 115473478628274326
+      Warrior_Sheet-Effect_102: -5072038167401593141
+      Warrior_Sheet-Effect_103: 1209288620382777180
+      Warrior_Sheet-Effect_104: 6288422297757579082
+      Warrior_Sheet-Effect_105: 8763952654032722262
+      Warrior_Sheet-Effect_106: 7710581811681040085
+      Warrior_Sheet-Effect_107: -4208995097174423316
+      Warrior_Sheet-Effect_108: 3452050695099243210
+      Warrior_Sheet-Effect_109: 2129506922609220151
+      Warrior_Sheet-Effect_11: -6179113146597259875
+      Warrior_Sheet-Effect_110: -8959543402948288788
+      Warrior_Sheet-Effect_111: -3871296790637727015
+      Warrior_Sheet-Effect_112: 486981873210602661
+      Warrior_Sheet-Effect_113: 5596750852176582002
+      Warrior_Sheet-Effect_114: -147368431713602355
+      Warrior_Sheet-Effect_115: 6509321921613263128
+      Warrior_Sheet-Effect_12: -7195227389596926799
+      Warrior_Sheet-Effect_13: -7083850147136336687
+      Warrior_Sheet-Effect_14: -7879541775824577086
+      Warrior_Sheet-Effect_15: -6442761953431332421
+      Warrior_Sheet-Effect_16: -7823500323640422531
+      Warrior_Sheet-Effect_17: 3272844186751121127
+      Warrior_Sheet-Effect_18: 8629003983396144442
+      Warrior_Sheet-Effect_19: -6211648682532063752
+      Warrior_Sheet-Effect_2: -4486162353907066099
+      Warrior_Sheet-Effect_20: 4804923502247703499
+      Warrior_Sheet-Effect_21: -6253208296904073923
+      Warrior_Sheet-Effect_22: -381468241496348146
+      Warrior_Sheet-Effect_23: -2164224423321271568
+      Warrior_Sheet-Effect_24: 7378919880078719499
+      Warrior_Sheet-Effect_25: -50406204238961237
+      Warrior_Sheet-Effect_26: 2833012263988642564
+      Warrior_Sheet-Effect_27: 1619122817114066791
+      Warrior_Sheet-Effect_28: -3728085103066422436
+      Warrior_Sheet-Effect_29: 5309330118571133426
+      Warrior_Sheet-Effect_3: -7105675749794256429
+      Warrior_Sheet-Effect_30: 2138419889203400846
+      Warrior_Sheet-Effect_31: -3793288683446833867
+      Warrior_Sheet-Effect_32: 7809884292531708377
+      Warrior_Sheet-Effect_33: 8758733799639075308
+      Warrior_Sheet-Effect_34: 4273360486593703493
+      Warrior_Sheet-Effect_35: 8740081516789230483
+      Warrior_Sheet-Effect_36: 4245071895355107723
+      Warrior_Sheet-Effect_37: 8207571220096118977
+      Warrior_Sheet-Effect_38: 7910466545735013580
+      Warrior_Sheet-Effect_39: -4360246032673291897
+      Warrior_Sheet-Effect_4: 932576740597027765
+      Warrior_Sheet-Effect_40: -6130774247032492815
+      Warrior_Sheet-Effect_41: -7784280053648753441
+      Warrior_Sheet-Effect_42: -8105224185696963899
+      Warrior_Sheet-Effect_43: 565109345717033213
+      Warrior_Sheet-Effect_44: 3578844115799939244
+      Warrior_Sheet-Effect_45: -8346973252730123848
+      Warrior_Sheet-Effect_46: 3675700599212663255
+      Warrior_Sheet-Effect_47: -6199907869733816761
+      Warrior_Sheet-Effect_48: -9068822172998705990
+      Warrior_Sheet-Effect_49: 4778756267546337206
+      Warrior_Sheet-Effect_5: 8053934741035486310
+      Warrior_Sheet-Effect_50: -5417263232604538632
+      Warrior_Sheet-Effect_51: -8179423753346160949
+      Warrior_Sheet-Effect_52: -1605837713619785204
+      Warrior_Sheet-Effect_53: 8858915403469927737
+      Warrior_Sheet-Effect_54: 5335032761891035287
+      Warrior_Sheet-Effect_55: 8562263981820643917
+      Warrior_Sheet-Effect_56: 7739141928638578783
+      Warrior_Sheet-Effect_57: -1765949524758486658
+      Warrior_Sheet-Effect_58: -1406694122392401829
+      Warrior_Sheet-Effect_59: 3914160388638673933
+      Warrior_Sheet-Effect_6: 4312510042007804440
+      Warrior_Sheet-Effect_60: 709901728315876072
+      Warrior_Sheet-Effect_61: -5647377392427310024
+      Warrior_Sheet-Effect_62: -5110843521143403644
+      Warrior_Sheet-Effect_63: -8626763743991069669
+      Warrior_Sheet-Effect_64: -8669300221853394086
+      Warrior_Sheet-Effect_65: -8606690382453196554
+      Warrior_Sheet-Effect_66: -1003838945947052602
+      Warrior_Sheet-Effect_67: 1786230212584650817
+      Warrior_Sheet-Effect_68: 2896272659956946786
+      Warrior_Sheet-Effect_69: 2127461698910248042
+      Warrior_Sheet-Effect_7: -3637831218265681369
+      Warrior_Sheet-Effect_70: 8874842850510428824
+      Warrior_Sheet-Effect_71: -1175057978942713942
+      Warrior_Sheet-Effect_72: 8396084745013482390
+      Warrior_Sheet-Effect_73: -5219189033981844993
+      Warrior_Sheet-Effect_74: 8048201136183370311
+      Warrior_Sheet-Effect_75: -5008098951225157325
+      Warrior_Sheet-Effect_76: 3500951761227251082
+      Warrior_Sheet-Effect_77: -848416997838638187
+      Warrior_Sheet-Effect_78: -1594377132886445991
+      Warrior_Sheet-Effect_79: -7939720171757009327
+      Warrior_Sheet-Effect_8: 7890055846987212836
+      Warrior_Sheet-Effect_80: 4278741268874708782
+      Warrior_Sheet-Effect_81: -5551026827497223419
+      Warrior_Sheet-Effect_82: -2437237654950474820
+      Warrior_Sheet-Effect_83: -5853263684127566195
+      Warrior_Sheet-Effect_84: 806391716420303315
+      Warrior_Sheet-Effect_85: -7703501868747715773
+      Warrior_Sheet-Effect_86: -5742998253431553049
+      Warrior_Sheet-Effect_87: 1550331120443448429
+      Warrior_Sheet-Effect_88: -3380132617870049673
+      Warrior_Sheet-Effect_89: -6656010539272679822
+      Warrior_Sheet-Effect_9: -1755831512471263806
+      Warrior_Sheet-Effect_90: -6761883565659206456
+      Warrior_Sheet-Effect_91: -2106872485169043283
+      Warrior_Sheet-Effect_92: -5691269341329648135
+      Warrior_Sheet-Effect_93: -8491356359149837760
+      Warrior_Sheet-Effect_94: -4479905760731915366
+      Warrior_Sheet-Effect_95: -7781806043594523482
+      Warrior_Sheet-Effect_96: -2493374651010981141
+      Warrior_Sheet-Effect_97: -7685447711378399537
+      Warrior_Sheet-Effect_98: 787512443710130017
+      Warrior_Sheet-Effect_99: 1667360231840587918
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
