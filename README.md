@@ -20,7 +20,7 @@
 
 - [x] 环境搭建（Unity 6 + VS Code + Git 版本控制）
 - [x] 速成部分完结（角色移动/跳跃/攻击、动画事件、受击冷却示例、`Enemy` 继承多态练习，已归档为 Tag [`v0.1-crash-course`](https://github.com/youarer1ght/unity-rpg-learning/tree/v0.1-crash-course)）
-- [ ] 有限状态机（FSM）与多功能玩家控制器（进行中：已完成 FSM 基础框架、新版 Input System 与 Idle/Move 状态切换）
+- [x] 有限状态机（FSM）与多功能玩家控制器（初始部分完成：Idle / Move / Jump / Fall / WallSlide / WallJump / Dash / 三段 BasicAttack / JumpAttack 状态与动画、Animator 状态机、新版 Input System）
 - [ ] 关卡搭建、视差背景（Parallax）与相机控制
 - [ ] 敌人 AI 与战斗系统（冲刺、反击、技能）
 - [ ] 进阶 RPG 系统（物品、制作、暴击 / 闪避 / 魔法伤害 / 元素效果等属性）
